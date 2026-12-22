@@ -1,0 +1,10 @@
+export declare const buildNativeButtons: (text: string, buttons?: any[], footer?: string) => any;
+export declare const buildAiRich: (text: string, opts?: any) => any;
+export declare const withAiIcon: (content?: any) => any;
+export declare const isLidJid: (jid: string) => boolean;
+export declare const lidToJid: (lid: string, map?: Record<string,string>) => string;
+export declare const channelJid: (id: string) => string;
+export declare const buildAlbum: (items?: any[], caption?: string) => any;
+export declare const fullProfilePic: (sock: any, jid: string) => Promise<string>;
+export declare const sendNativeButtons: (sock: any, jid: string, text: string, buttons: any[], footer?: string, opts?: any) => Promise<any>;
+export declare const sendAiRich: (sock: any, jid: string, text: string, opts?: any) => Promise<any>;
