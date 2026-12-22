@@ -8,3 +8,5 @@ export declare const buildAlbum: (items?: any[], caption?: string) => any;
 export declare const fullProfilePic: (sock: any, jid: string) => Promise<string>;
 export declare const sendNativeButtons: (sock: any, jid: string, text: string, buttons: any[], footer?: string, opts?: any) => Promise<any>;
 export declare const sendAiRich: (sock: any, jid: string, text: string, opts?: any) => Promise<any>;
+export declare const buildListMessage: (text: string, buttonText: string, sections?: any[], footer?: string) => any;
+export declare const sendListMessage: (sock: any, jid: string, text: string, buttonText: string, sections: any[], footer?: string, opts?: any) => Promise<any>;
