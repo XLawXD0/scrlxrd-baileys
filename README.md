@@ -12,7 +12,7 @@
 
 ## ✨ Mod Features
 - **Native buttons** — quick reply, CTA URL, CTA copy (`buildNativeButtons`, `sendNativeButtons`)
-- **AI rich / airich + AI icon** — `buildAiRich`, `sendAiRich`, `withAiIcon`
+- **AI rich / airich + AI icon** — `buildAiRich`, `sendAiRich`, `withAiIcon`, plus **airich HTML** `buildAiRichHtml`/`sendAiRichHtml` (richResponseMessage + unifiedResponse `GenAIaeacdsnwHtmlPrimitive`, render HTML interaktif di tampilan AI)
 - **Custom pairing codes** — `requestPairingCode(phone, customCode)`
 - **Channel & album helpers** — `channelJid`, `buildAlbum`
 - **LID helpers** — `isLidJid`, `lidToJid`
@@ -25,10 +25,11 @@ npm install github:XLawXD0/scrlxrd-baileys
 
 ## 🚀 Usage
 ```js
-import makeWASocket, { sendNativeButtons, sendAiRich } from 'scrlxrd-baileys'
+import makeWASocket, { sendNativeButtons, sendAiRich, sendAiRichHtml } from 'scrlxrd-baileys'
 const sock = makeWASocket({ auth: state })
 await sendNativeButtons(sock, jid, 'Halo!', [{ text: 'Menu', id: '.menu' }, { text: 'Website', url: 'https://example.com' }], 'ScrLxrd')
 await sendAiRich(sock, jid, 'Jawaban AI dengan ikon AI ✨')
+await sendAiRichHtml(sock, jid, '<h1>Halo</h1>', { text: 'Halo' }) // airich HTML
 ```
 
 ## 🐞 Found a Bug?
